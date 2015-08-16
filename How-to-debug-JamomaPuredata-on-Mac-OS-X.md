@@ -2,7 +2,9 @@ First you need to clone the [JamomaPuredata repository ](https://github.com/jamo
 This is the easiest step.
 
 `$ git clone https://github.com/jamoma/JamomaPureData.git`
+
 `$ cd JamomaPuredata`
+
 `$ git submodule update --init`
 
 Then you could use the CMake GUI to configure the project, or use this command line to generate the project : 
