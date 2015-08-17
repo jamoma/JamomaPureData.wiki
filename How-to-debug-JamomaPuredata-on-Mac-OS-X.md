@@ -8,7 +8,7 @@ This is the easiest step.
 Then you could use the CMake GUI to configure the project, or use this command line to generate the project :   
     
     cmake -G "Xcode" -DCMAKE_INSTALL_PREFIX=${PWD}/JamomaInstall -DFAT_BINARY=ON \ 
-        -DPD_MAIN_PATH=/Applications/Pd-0.46-6-64bit.app/Contents/Resources/src \
+        -DPD_MAIN_PATH=/Applications/Pd-0.46-6-64bit.app/Contents/Resources \
         /path/to/the/JamomaPuredata/folder
 
 This will generate Xcode project.
